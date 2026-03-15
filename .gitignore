@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Model/output files
+*.h5
